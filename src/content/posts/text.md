@@ -468,4 +468,3 @@ Trusty的安全存储机制采用加密存储和绑定策略，敏感数据以�
 [ref40]: https://blog.csdn.net/yan_chenglong/article/details/140050863
 [ref41]: https://www.sina.cn/gc/article/nirtrzq5015428.html
 [ref42]: https://www.toutiao.com/a7568395566984593954/
-```  
